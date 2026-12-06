@@ -1,0 +1,274 @@
+{
+  "source": {
+    "title": "ROCKETS Responsibilities Template",
+    "author": "Riley Brown",
+    "video_url": "https://www.youtube.com/watch?v=djB-2L5STiA",
+    "template_url": "https://docs.google.com/spreadsheets/d/1GiyLyVMQPzhSSjCchDIZ1h2mFmseRIhhNjlQRZmx52g/edit"
+  },
+  "examples": [
+    {
+      "id": "riley-keep-editor-unblocked",
+      "category": "My Setup",
+      "role": "Riley",
+      "responsibility": "Keep my editor unblocked",
+      "operations_and_scope": "Check every editor handoff for missing access, footage, briefs or instructions across Slack, Gmail, Notion (Scripts) and ClickUp (Deals). Spin up a Codex session to open each shared doc in an incognito browser and confirm it really opens. Fix a blocker directly when it can. Alert Riley; never change permissions or contact anyone else without instruction.",
+      "cadence_and_triggers": "Every 30 minutes, including overnight (America/New_York).",
+      "key_result": "Each blocker has a clear action, an owner and a source link. Reminders keep coming until Riley or later evidence confirms it's resolved.",
+      "engagement": "Urgent alert in the main dot thread and over text: the missing item, the action and the link. Repeat unresolved blockers. Stay quiet when everything is clear.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "riley-track-v2-work-trial",
+      "category": "My Setup",
+      "role": "Riley",
+      "responsibility": "Track the v2.video work trial",
+      "operations_and_scope": "Read the trial developer's updates in Slack #devteam and the GitHub commits, PRs and issues in the video-versions repo. Update the trial-progress page and keep any edits Riley made. No code changes, outreach or hiring decisions.",
+      "cadence_and_triggers": "Twice daily, 9 AM and 7 PM (America/New_York).",
+      "key_result": "Every goal, deliverable, blocker and next step links to its source. Progress is compared against the original prototype so old features don't count as new work. It's clear what was reported, what was checked in the code, what was tested and what Riley approved.",
+      "engagement": "Message in the main ChatGPT thread with the page link for real progress, blockers that need Riley, or the final review. Otherwise update quietly. Report any access gaps.",
+      "term": "Until Jan 1"
+    },
+    {
+      "id": "riley-make-youtube-clips",
+      "category": "My Setup",
+      "role": "Riley",
+      "responsibility": "Make clips of every new YouTube video",
+      "operations_and_scope": "Check YouTube for new uploads. For each new video, make 5 to 7 vertical clips, using the Tella MCP for footage and any video editing tools. No approval needed to make clips. Before editing, confirm MacBook and Tella access; if blocked, log the video URL as pending and check for existing clips before retrying.",
+      "cadence_and_triggers": "Every day at 6 PM (America/New_York), including weekends. Every Friday, review the week's clips with Riley and refine this row.",
+      "key_result": "High-quality short-form clips that look like Riley's other clips and that he'd want to post: strong hook, no word gaps, good pacing, clean captions, framing and audio. Use the clip Riley liked as the reference and apply Friday's feedback to the next batch.",
+      "engagement": "Message in ChatGPT with every clip's v2.video link.",
+      "term": "Ongoing, review Fridays until it's in a rhythm"
+    },
+    {
+      "id": "creator-promised-links",
+      "category": "Content Creators",
+      "role": "Creator",
+      "responsibility": "Make sure every link I promise on camera is in the description",
+      "operations_and_scope": "Read the transcript of each new upload and its description. Find every “link in the description” moment and match it to a working link. May draft the missing links and a new description. Never edits the live description without approval.",
+      "cadence_and_triggers": "Within 1 hour of each new upload.",
+      "key_result": "Every promise on camera has a matching link that opens in an incognito browser. Zero broken or missing links.",
+      "engagement": "One message with the missing links and a ready-to-paste description. Silent when everything checks out.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "creator-sponsor-deliverables",
+      "category": "Content Creators",
+      "role": "Creator",
+      "responsibility": "Keep every sponsor deliverable on time",
+      "operations_and_scope": "Read sponsor email threads, contracts and the deal tracker. May update the tracker and draft replies. Never sends anything to a brand and never agrees to dates.",
+      "cadence_and_triggers": "Weekdays 9 AM ET, plus any new email from a sponsor's domain.",
+      "key_result": "Every deliverable has a due date, owner, status and source link. Nothing goes past due without a warning 48 hours earlier.",
+      "engagement": "Monday summary in the main thread. Text only when something is due within 24 hours and isn't ready.",
+      "term": "Ongoing, review quarterly"
+    },
+    {
+      "id": "creator-triage-comments",
+      "category": "Content Creators",
+      "role": "Creator",
+      "responsibility": "Triage comments on my newest videos",
+      "operations_and_scope": "Read comments on the last 3 uploads. May hide obvious spam and log good video ideas to a sheet. Drafts replies to real questions; never replies publicly on its own.",
+      "cadence_and_triggers": "Twice a day for the first 72 hours after upload, then daily.",
+      "key_result": "Spam gone within 12 hours. The top 10 questions have draft replies. New ideas are logged with the comment link.",
+      "engagement": "Daily digest in the main thread. Stays quiet if there are fewer than 5 new comments.",
+      "term": "7 days per video"
+    },
+    {
+      "id": "creator-competitor-breakouts",
+      "category": "Content Creators",
+      "role": "Creator",
+      "responsibility": "Watch competitors for breakout videos",
+      "operations_and_scope": "Track a list of 15 channels. Log new uploads with title, thumbnail, views and views vs. the channel's median. Research only; no outreach.",
+      "cadence_and_triggers": "Daily at 7 AM ET. Trigger: any video doing 3x its channel's median in 48 hours.",
+      "key_result": "Each outlier is logged with a link and one sentence on why it worked, plus an idea for my channel.",
+      "engagement": "Friday roundup. Instant message only for an outlier in my exact niche.",
+      "term": "Ongoing, review monthly"
+    },
+    {
+      "id": "creator-podcast-publish-kit",
+      "category": "Content Creators",
+      "role": "Creator",
+      "responsibility": "Turn every podcast episode into a publish kit",
+      "operations_and_scope": "Read the episode transcript and raw files. May draft titles, a description with timestamps, 3 thumbnail concepts and 5 clip picks. Publishing needs approval.",
+      "cadence_and_triggers": "When a new episode lands in the recordings folder.",
+      "key_result": "Kit is ready within 3 hours. Timestamps match the real audio. Every quote is word for word.",
+      "engagement": "One message with the kit link when it's ready.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "founder-investor-update",
+      "category": "Founders and Operators",
+      "role": "Founder",
+      "responsibility": "Draft the monthly investor update",
+      "operations_and_scope": "Pull numbers from Stripe, product analytics and the issue tracker, plus last month's update. Drafts in a doc. Never sends.",
+      "cadence_and_triggers": "The 25th of every month.",
+      "key_result": "Draft has revenue, burn, runway, top 3 wins, top 3 problems and clear asks. Every number links to its source.",
+      "engagement": "Message with the doc link on the 25th.",
+      "term": "Until the next round closes"
+    },
+    {
+      "id": "founder-catch-churn",
+      "category": "Founders and Operators",
+      "role": "Founder",
+      "responsibility": "Catch customers before they churn",
+      "operations_and_scope": "Read billing, support tickets and usage data (read-only). May tag accounts in the CRM and draft a save plan. Never contacts customers.",
+      "cadence_and_triggers": "Daily 8 AM. Triggers: failed payment, usage down 40% week over week, or an angry ticket.",
+      "key_result": "Every flagged account has the reason, the revenue at risk and one suggested next step.",
+      "engagement": "Slack DM for accounts over $500/mo. Everything else in a daily digest.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "founder-hiring-pipeline",
+      "category": "Founders and Operators",
+      "role": "Founder",
+      "responsibility": "Keep the hiring pipeline moving",
+      "operations_and_scope": "Read the applicant tracker, calendar and email. May schedule interviews from approved time slots. Never rejects or makes offers.",
+      "cadence_and_triggers": "Every 2 hours on weekdays.",
+      "key_result": "No candidate waits more than 48 hours for a next step.",
+      "engagement": "End-of-day list of who's stuck and why.",
+      "term": "Until the role is filled"
+    },
+    {
+      "id": "operator-audit-software-spend",
+      "category": "Founders and Operators",
+      "role": "Operator",
+      "responsibility": "Audit our software spend",
+      "operations_and_scope": "Read card statements and billing emails. May build a list and draft cancellation emails. Cancels nothing.",
+      "cadence_and_triggers": "1st of every month.",
+      "key_result": "Every recurring charge is listed with owner, cost and last-used date. Unused seats and duplicates are flagged.",
+      "engagement": "One message with the list and the savings total.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "operator-chase-unpaid-invoices",
+      "category": "Founders and Operators",
+      "role": "Operator",
+      "responsibility": "Chase unpaid invoices",
+      "operations_and_scope": "Read invoicing and the payments inbox. May send pre-approved, polite reminder templates. Anything else needs approval.",
+      "cadence_and_triggers": "Daily. Trigger: an invoice 7 days past due.",
+      "key_result": "Every overdue invoice has had a reminder and has a next step. Days-to-paid trends down.",
+      "engagement": "Weekly summary. Message right away for anything over $5K and 30 days late.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "marketing-monday-performance-report",
+      "category": "Marketing and Sales",
+      "role": "Marketing",
+      "responsibility": "Own the Monday performance report",
+      "operations_and_scope": "Read analytics, ad accounts and the email platform (read-only). Writes one page.",
+      "cadence_and_triggers": "Mondays at 8 AM.",
+      "key_result": "Week over week numbers plus 3 insights, each with a number and a source.",
+      "engagement": "Draft report to the team channel for review.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "marketing-launch-day-monitoring",
+      "category": "Marketing and Sales",
+      "role": "Marketing",
+      "responsibility": "Run launch-day monitoring",
+      "operations_and_scope": "Watch X, Reddit, Hacker News and Product Hunt for mentions. Logs everything and drafts replies. Never posts.",
+      "cadence_and_triggers": "Every 15 minutes on launch day, then hourly for 3 days.",
+      "key_result": "Every mention logged with sentiment. Bug reports are routed to engineering within 30 minutes.",
+      "engagement": "Launch channel for everything. Text only for a negative post going viral.",
+      "term": "72 hours, then stop"
+    },
+    {
+      "id": "marketing-weekly-newsletter",
+      "category": "Marketing and Sales",
+      "role": "Marketing",
+      "responsibility": "Assemble the weekly newsletter draft",
+      "operations_and_scope": "Read bookmarks, saved notes and last week's issue. Drafts in the newsletter editor. Never publishes.",
+      "cadence_and_triggers": "Thursdays at 2 PM.",
+      "key_result": "Draft in house voice. Every claim has a link, and every link is tested.",
+      "engagement": "Main thread with the draft link.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "sales-no-deal-goes-quiet",
+      "category": "Marketing and Sales",
+      "role": "Sales",
+      "responsibility": "Make sure no deal goes quiet",
+      "operations_and_scope": "Read the CRM and email. Drafts follow-ups. Sends only after approval.",
+      "cadence_and_triggers": "Daily 8 AM. Trigger: no reply in 3 business days.",
+      "key_result": "Every open deal has a next step and a date.",
+      "engagement": "Morning list of drafts ready to send.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "sales-external-meeting-prep",
+      "category": "Marketing and Sales",
+      "role": "Sales",
+      "responsibility": "Prep me for every external meeting",
+      "operations_and_scope": "Read the calendar, CRM history and the web. Writes a one-page brief.",
+      "cadence_and_triggers": "60 minutes before any meeting with someone outside the company.",
+      "key_result": "Brief covers who they are, company news from the last 30 days, our last conversation and 3 good questions.",
+      "engagement": "Message 30 minutes before the meeting.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "engineering-triage-issues",
+      "category": "Engineering",
+      "role": "Engineer",
+      "responsibility": "Keep the issue tracker triaged",
+      "operations_and_scope": "Read new GitHub issues and error alerts. May label, dedupe and try to reproduce in a Codex session. Never merges or closes customer issues.",
+      "cadence_and_triggers": "On every new issue, plus an hourly error-spike check.",
+      "key_result": "Every new issue is labeled within 1 hour with repro steps or “can't reproduce”.",
+      "engagement": "Engineering channel. Text only for a production outage.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "engineering-patch-dependencies",
+      "category": "Engineering",
+      "role": "Engineer",
+      "responsibility": "Patch vulnerable dependencies",
+      "operations_and_scope": "Read security advisories and dependency alerts. May open a branch and a PR with the upgrade and run tests. Never merges.",
+      "cadence_and_triggers": "Daily, plus right away for any critical advisory.",
+      "key_result": "A PR with passing tests, or a clear note on why tests fail.",
+      "engagement": "Engineering channel. Text for a critical issue in a production dependency.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "engineering-release-notes",
+      "category": "Engineering",
+      "role": "Engineer",
+      "responsibility": "Write release notes",
+      "operations_and_scope": "Read merged PRs since the last tag. Drafts customer-facing notes in plain language.",
+      "cadence_and_triggers": "When a new release tag is created.",
+      "key_result": "Every user-facing change is covered. No internal jargon. Links to docs where they exist.",
+      "engagement": "Main thread with the draft.",
+      "term": "Ongoing"
+    },
+    {
+      "id": "personal-inbox-zero",
+      "category": "Personal",
+      "role": "Personal",
+      "responsibility": "Run my inbox down to what needs me",
+      "operations_and_scope": "Read email. May label, archive newsletters and receipts, and draft replies. Never sends or deletes.",
+      "cadence_and_triggers": "Hourly, 8 AM to 6 PM on weekdays.",
+      "key_result": "The inbox only holds things that need me, each with a draft ready.",
+      "engagement": "5 PM digest. Text only for VIPs marked urgent.",
+      "term": "Ongoing, review in 2 weeks"
+    },
+    {
+      "id": "personal-watch-trips",
+      "category": "Personal",
+      "role": "Personal",
+      "responsibility": "Watch my trips end to end",
+      "operations_and_scope": "Read booking confirmations and the calendar. May add events and check in where allowed. Bookings and changes need approval.",
+      "cadence_and_triggers": "24 hours before each flight, plus any gate or time change.",
+      "key_result": "Every trip has flights, hotel and ground transport on the calendar. No missed check-ins.",
+      "engagement": "Text for gate changes and delays. Everything else in the main thread.",
+      "term": "Ends when the trip ends"
+    },
+    {
+      "id": "personal-family-logistics",
+      "category": "Personal",
+      "role": "Personal",
+      "responsibility": "Keep family logistics on the calendar",
+      "operations_and_scope": "Read school and activity emails. May add events and draft RSVPs.",
+      "cadence_and_triggers": "Daily at 7 PM.",
+      "key_result": "Every date, form and payment deadline is on the shared calendar with a reminder.",
+      "engagement": "Evening digest only when something new came in.",
+      "term": "School year"
+    }
+  ]
+}

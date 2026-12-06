@@ -1,0 +1,26 @@
+services:
+  rockets-studio:
+    container_name: rockets-studio
+    # Pull prebuilt multi-arch image from GHCR, or build locally when running `docker compose up -d --build`
+    image: ${ROCKETS_IMAGE:-ghcr.io/liferoundhere/rockets-studio:latest}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${ROCKETS_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+      # Phase 2 AI-Guided Compiler settings (optional in Phase 1)
+      ROCKETS_AI_PROVIDER: ${ROCKETS_AI_PROVIDER:-gemini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then((r)=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s

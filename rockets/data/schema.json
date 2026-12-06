@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/liferoundhere/Frameworks/rockets/data/schema.json",
+  "title": "ROCKETS Agent Responsibility",
+  "description": "Canonical schema for an AI agent responsibility defined using the ROCKETS framework (Responsibility, Operations & Scope, Cadence & Triggers, Key Result, Engagement, Term, Status).",
+  "type": "object",
+  "required": [
+    "responsibility",
+    "operations_and_scope",
+    "cadence_and_triggers",
+    "key_result",
+    "engagement",
+    "term",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Optional slug or unique identifier for this responsibility."
+    },
+    "category": {
+      "type": "string",
+      "description": "Optional grouping such as Content Creators, Founders and Operators, Marketing and Sales, Engineering, Personal."
+    },
+    "role": {
+      "type": "string",
+      "description": "Who this responsibility is for (e.g., Founder, Engineer, Creator, Personal)."
+    },
+    "responsibility": {
+      "type": "string",
+      "minLength": 1,
+      "description": "R: What job should the agent own, and what outcome do you want?"
+    },
+    "operations_and_scope": {
+      "type": "object",
+      "description": "O: Where the agent looks, what it can do autonomously, and what requires approval or is prohibited.",
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full natural-language operations and scope specification."
+        },
+        "sources": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Tools, channels, repos, inboxes, or folders the agent inspects."
+        },
+        "allowed_autonomous_actions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Actions the agent may execute without asking first."
+        },
+        "approval_required_actions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Actions that explicitly require human confirmation."
+        },
+        "prohibited_actions": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Hard boundaries the agent must never cross."
+        }
+      }
+    },
+    "cadence_and_triggers": {
+      "type": "object",
+      "description": "C: What schedule or event triggers a run, including explicit time zone.",
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full schedule and trigger description."
+        },
+        "schedule": {
+          "type": "string",
+          "description": "Recurring cadence (e.g., 'Every 30 minutes', 'Weekdays at 9 AM')."
+        },
+        "triggers": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Event-based triggers (e.g., 'New GitHub issue', 'Invoice 7 days past due')."
+        },
+        "timezone": {
+          "type": "string",
+          "description": "IANA time zone identifier (e.g., 'America/New_York')."
+        }
+      }
+    },
+    "key_result": {
+      "type": "object",
+      "description": "K: What good work looks like, self-verification checks, and completion criteria.",
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full definition of done and quality bar."
+        },
+        "verification_checks": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "How the agent checks its own output before reporting."
+        },
+        "refinement_rules": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Standing rules accumulated from prior feedback and weekly reviews."
+        }
+      }
+    },
+    "engagement": {
+      "type": "object",
+      "description": "E: Notification channels by urgency and explicit silence rules.",
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full notification and quiet-mode policy."
+        },
+        "routine_channel": {
+          "type": "string",
+          "description": "Where normal updates/digests go (e.g., main thread, Slack channel)."
+        },
+        "urgent_channel": {
+          "type": "string",
+          "description": "High-priority escalation channel reserved for emergencies (e.g., SMS/text)."
+        },
+        "urgent_criteria": {
+          "type": "string",
+          "description": "Exact condition that justifies using the urgent channel."
+        },
+        "stay_quiet_when": {
+          "type": "string",
+          "description": "Condition under which the agent sends no message."
+        }
+      }
+    },
+    "term": {
+      "type": "object",
+      "description": "T: Lifespan, end condition, and review cadence.",
+      "required": ["summary"],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full term description (e.g., 'Ongoing', 'Until Jan 1', '72 hours, then stop')."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["ongoing", "fixed_date", "fixed_duration", "milestone"]
+        },
+        "end_condition": {
+          "type": "string",
+          "description": "When the job stops automatically (if temporary)."
+        },
+        "review_cadence": {
+          "type": "string",
+          "description": "How often to review and refine (e.g., 'Every Friday', 'Quarterly')."
+        }
+      }
+    },
+    "status": {
+      "type": "object",
+      "description": "S: Lifecycle state, check link, and last verified run.",
+      "required": ["state"],
+      "properties": {
+        "state": {
+          "type": "string",
+          "enum": ["Proposed", "Active", "Blocked", "Paused", "Done"],
+          "default": "Proposed"
+        },
+        "check_link": {
+          "type": "string",
+          "description": "URL or identifier of the live scheduled check / automation."
+        },
+        "last_verified_run": {
+          "type": "string",
+          "description": "Timestamp or note from the most recent human-verified run."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Current blocker details or status notes."
+        }
+      }
+    }
+  }
+}

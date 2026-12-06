@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #f7f5f0;
+  --surface: #ffffff;
+  --surface-muted: #f1eee7;
+  --border: #e4dfd4;
+  --border-strong: #cfc8ba;
+  --ink: #141619;
+  --ink-muted: #5a606b;
+  --accent: #ea580c;
+  --accent-soft: #fff3eb;
+  --console-bg: #0e1116;
+  --console-surface: #161b22;
+  --console-border: #272e3a;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, sans-serif;
+    background-color: var(--canvas);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Space Grotesk", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+      sans-serif;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+      Consolas, monospace;
+  }
+}
+
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(20, 22, 25, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 22, 25, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.console-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.console-scroll::-webkit-scrollbar-track {
+  background: #0e1116;
+}
+
+.console-scroll::-webkit-scrollbar-thumb {
+  background: #2b3340;
+  border-radius: 9999px;
+}
+
+.console-scroll::-webkit-scrollbar-thumb:hover {
+  background: #3d4859;
+}
